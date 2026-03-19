@@ -9,26 +9,7 @@ import { CommonModule } from '@angular/common';
   styleUrl: './app.css'
 })
 export class AppComponent implements OnInit {
-  
-  // Tes Projets (issus du CV et de nos tests)
-  projects = [
-    {
-      id: 1,
-      title: 'Mon Portfolio Full Stack',
-      description: 'Conception et développement d’un site moderne présentant mon parcours et mes réalisations.',
-      technologies: 'Angular 18, Tailwind CSS',
-      githubLink: 'https://github.com/votre-pseudo'
-    },
-    {
-      id: 2,
-      title: 'Analyseur de données CSV',
-      description: 'Outil puissant pour traiter des fichiers de données et générer des statistiques en Java.',
-      technologies: 'Java, Spring Batch',
-      githubLink: '#'
-    }
-  ];
 
-  // Tes Expériences (recopiées de ton CV)
   experiences = [
     {
       company: 'Infovisa',
@@ -109,7 +90,7 @@ export class AppComponent implements OnInit {
     console.log("Portfolio d'Alexandre chargé avec succès !");
   }
 
-  isContactModalOpen = false; // La popup est fermée par défaut
+  isContactModalOpen = false;
 
   toggleContactModal() {
     this.isContactModalOpen = !this.isContactModalOpen;
